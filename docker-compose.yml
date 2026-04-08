@@ -30,9 +30,12 @@ services:
       APP_JWT_SECRET: your-very-secret-key-minimum-256-bits-long-for-hs256
       APP_JWT_ACCESS_EXPIRATION_MS: 900000
       APP_JWT_REFRESH_EXPIRATION_MS: 604800000
+      SPRINGDOC_API_DOCS_ENABLED: "false"
+      SPRINGDOC_SWAGGER_UI_ENABLED: "false"
     depends_on:
       db:
         condition: service_healthy
+
 
 volumes:
   postgres_data:
